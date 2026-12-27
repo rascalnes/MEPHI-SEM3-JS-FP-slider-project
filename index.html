@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Completed Projects Slider</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="slider">
+    <!-- Ссылки-табы -->
+    <nav class="slider__tabs" aria-label="Projects navigation">
+        <button class="slider__tab is-active" data-index="0">ROSTOV-ON-DON, ADMIRAL</button>
+        <button class="slider__tab" data-index="1">SOCHI THIEVES</button>
+        <button class="slider__tab" data-index="2">ROSTOV-ON-DON PATRIOTIC</button>
+    </nav>
+
+    <div class="slider__content">
+        <!-- Левая колонка -->
+        <div class="slider__info">
+            <h2 class="slider__title">COMPLETED<br>PROJECTS <span class="slider__line"></span></h2>
+            <p class="slider__desc">
+                Only a small part of the work performed by our company is presented
+                on the site. For 14 years on in the construction
+                market we have made happy more than 1000 families
+            </p>
+
+            <div class="slider__details">
+                <div class="slider__detail">
+                    <h3>CITY:</h3>
+                    <p id="slide-city"></p>
+                </div>
+                <div class="slider__detail">
+                    <h3>APARTMENT AREA:</h3>
+                    <p id="slide-area"></p>
+                </div>
+                <div class="slider__detail">
+                    <h3>REPAIR TIME:</h3>
+                    <p id="slide-time"></p>
+                </div>
+                <div class="slider__detail">
+                    <h3>REPAIR COST:</h3>
+                    <p id="slide-cost"></p>
+                </div>
+            </div>
+
+            <!-- Управление -->
+            <div class="slider__controls">
+                <button class="slider__arrow slider__arrow--prev" aria-label="Previous slide">
+                    <svg width="40" height="16" viewBox="0 0 40 16" fill="none">
+                        <path d="M40 8H2M2 8L9 1M2 8L9 15" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </button>
+
+                <div class="slider__dots">
+                    <button class="slider__dot is-active" data-index="0" aria-label="Slide 1"></button>
+                    <button class="slider__dot" data-index="1" aria-label="Slide 2"></button>
+                    <button class="slider__dot" data-index="2" aria-label="Slide 3"></button>
+                </div>
+
+                <button class="slider__arrow slider__arrow--next" aria-label="Next slide">
+                    <svg width="40" height="16" viewBox="0 0 40 16" fill="none">
+                        <path d="M0 8H38M38 8L31 1M38 8L31 15" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Правая колонка с фото -->
+        <div class="slider__image-wrapper">
+            <img id="slide-image" class="slider__image" src="" alt="Project photo">
+        </div>
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
