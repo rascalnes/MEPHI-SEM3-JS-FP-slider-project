@@ -1,4 +1,4 @@
-# Completed Projects Slider
+# Projects Slider
 
 Автономный слайдер для сайта, реализованный на чистом HTML, CSS и JavaScript (без сторонних библиотек и плагинов) по макету Figma.
 
