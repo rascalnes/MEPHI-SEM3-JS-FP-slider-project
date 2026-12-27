@@ -48,7 +48,11 @@ function goToSlide(index) {
     const slide = slides[currentIndex];
 
     // Обновление текста
-    cityEl.innerHTML = slide.city.join('<br>');
+    cityEl.textContent = '';
+    slide.city.forEach((line, i) => {
+        if (i > 0) cityEl.appendChild(document.createElement('br'));
+        cityEl.appendChild(document.createTextNode(line));
+    });
     areaEl.textContent = slide.area;
     timeEl.textContent = slide.time;
     costEl.textContent = slide.cost;

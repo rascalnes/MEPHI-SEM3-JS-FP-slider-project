@@ -28,6 +28,18 @@ body {
     margin-bottom: 52px;
 }
 
+/*.slider__tabs {*/
+/*    display: flex;*/
+/*    justify-content: flex-start;*/
+/*    gap: 78px;*/
+/*    margin-bottom: 52px;*/
+/*}*/
+
+/*.slider__right {*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*}*/
+
 .slider__tab {
     background: none;
     border: none;
@@ -76,7 +88,7 @@ body {
 
 .slider__line {
     position: absolute;
-    right: 160px;
+    left: 240px;
     bottom: 27%;
     width: 90px;
     height: 1px;
